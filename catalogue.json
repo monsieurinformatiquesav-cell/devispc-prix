@@ -1,0 +1,601 @@
+{
+  "merchants": [
+    {
+      "id": "amazon",
+      "name": "Amazon.fr",
+      "website": "https://www.amazon.fr"
+    },
+    {
+      "id": "ldlc",
+      "name": "LDLC",
+      "website": "https://www.ldlc.com"
+    },
+    {
+      "id": "materiel-net",
+      "name": "Materiel.net",
+      "website": "https://www.materiel.net"
+    },
+    {
+      "id": "topachat",
+      "name": "Top Achat",
+      "website": "https://www.topachat.com"
+    },
+    {
+      "id": "cdiscount",
+      "name": "Cdiscount",
+      "website": "https://www.cdiscount.com"
+    },
+    {
+      "id": "rueducommerce",
+      "name": "Rue du Commerce",
+      "website": "https://www.rueducommerce.fr"
+    },
+    {
+      "id": "alternate",
+      "name": "Alternate",
+      "website": "https://www.alternate.fr"
+    },
+    {
+      "id": "cybertek",
+      "name": "Cybertek / Picata",
+      "website": "https://www.cybertek.fr"
+    },
+    {
+      "id": "grosbill",
+      "name": "Grosbill",
+      "website": "https://www.grosbill.com"
+    }
+  ],
+  "components": [
+    {
+      "id": "cpu-r5-7600",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600 (3,8 GHz / 5,1 GHz)",
+      "mpn": "100-100001015BOX",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0BMQJWBDM"
+      }
+    },
+    {
+      "id": "cpu-r7-9700x",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 9700X (3,8 GHz / 5,5 GHz)",
+      "mpn": "100-100001404WOF",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0D6NMDNNX"
+      }
+    },
+    {
+      "id": "cpu-r7-7800x3d",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 7800X3D (4,2 GHz / 5,0 GHz)",
+      "mpn": "100-100000910WOF",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0BTZB7F88"
+      }
+    },
+    {
+      "id": "cpu-r9-9950x",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 9950X (4,3 GHz / 5,7 GHz)",
+      "mpn": "100-100001277WOF",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0D6NNRBGP"
+      }
+    },
+    {
+      "id": "cpu-r5-5600",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 5600 (3,5 GHz / 4,4 GHz)",
+      "mpn": "100-100000927BOX",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B09VCHR1VH"
+      }
+    },
+    {
+      "id": "cpu-i5-14400f",
+      "category": "cpu",
+      "name": "Intel Core i5-14400F (2,5 GHz / 4,7 GHz)",
+      "mpn": "BX8071514400F",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0CQ3142LB"
+      }
+    },
+    {
+      "id": "cpu-i7-14700k",
+      "category": "cpu",
+      "name": "Intel Core i7-14700K (3,4 GHz / 5,6 GHz)",
+      "mpn": "BX8071514700K",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0CHBFWJDN"
+      }
+    },
+    {
+      "id": "cpu-u7-265k",
+      "category": "cpu",
+      "name": "Intel Core Ultra 7 265K (3,9 GHz / 5,5 GHz)",
+      "mpn": "BX80768265K",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "mb-msi-b650-gaming-plus",
+      "category": "motherboard",
+      "name": "MSI B650 GAMING PLUS WIFI",
+      "mpn": "7E26-001R",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0CB6XZ7RH"
+      }
+    },
+    {
+      "id": "mb-asus-tuf-b650m",
+      "category": "motherboard",
+      "name": "ASUS TUF GAMING B650M-PLUS WIFI",
+      "mpn": "90MB1BG0-M0EAY0",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0BHHVLN34"
+      }
+    },
+    {
+      "id": "mb-gb-b650i-aorus",
+      "category": "motherboard",
+      "name": "Gigabyte B650I AORUS ULTRA",
+      "mpn": "B650I AORUS ULTRA",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0BYSMKDBW"
+      }
+    },
+    {
+      "id": "mb-asus-x870e-e",
+      "category": "motherboard",
+      "name": "ASUS ROG STRIX X870E-E GAMING WIFI",
+      "mpn": "90MB1IT0-M0EAY0",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DGQ7NHT2"
+      }
+    },
+    {
+      "id": "mb-msi-b550-tomahawk",
+      "category": "motherboard",
+      "name": "MSI MAG B550 TOMAHAWK",
+      "mpn": "7C91-002R",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B08B4V583Q"
+      }
+    },
+    {
+      "id": "mb-msi-b760m-ddr4",
+      "category": "motherboard",
+      "name": "MSI PRO B760M-A DDR4 II",
+      "mpn": "7D99-040R",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "mb-gb-z790-elite",
+      "category": "motherboard",
+      "name": "Gigabyte Z790 AORUS ELITE AX",
+      "mpn": "Z790 AORUS ELITE AX",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0BH28M64J"
+      }
+    },
+    {
+      "id": "mb-asus-prime-z890p",
+      "category": "motherboard",
+      "name": "ASUS PRIME Z890-P",
+      "mpn": "90MB1I50-M0EAY0",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DJDFX4M1"
+      }
+    },
+    {
+      "id": "ram-corsair-ddr5-32-6000",
+      "category": "ram",
+      "name": "Corsair Vengeance DDR5 32 Go (2 x 16 Go) 6000 MHz CL30",
+      "mpn": "CMK32GX5M2B6000C30",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0C3RYHZJQ"
+      }
+    },
+    {
+      "id": "ram-gskill-flare-32-6000",
+      "category": "ram",
+      "name": "G.Skill Flare X5 32 Go (2 x 16 Go) DDR5 6000 MHz CL30",
+      "mpn": "F5-6000J3038F16GX2-FX5",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0C1TKSDKR"
+      }
+    },
+    {
+      "id": "ram-gskill-tz5-32-6400",
+      "category": "ram",
+      "name": "G.Skill Trident Z5 RGB 32 Go (2 x 16 Go) DDR5 6400 MHz CL32",
+      "mpn": "F5-6400J3239G16GX2-TZ5RK",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "ram-kingston-ddr5-64-6000",
+      "category": "ram",
+      "name": "Kingston FURY Beast 64 Go (2 x 32 Go) DDR5 6000 MHz CL30",
+      "mpn": "KF560C30BBEK2-64",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0CYHC9FQB"
+      }
+    },
+    {
+      "id": "ram-corsair-lpx-16-3200",
+      "category": "ram",
+      "name": "Corsair Vengeance LPX 16 Go (2 x 8 Go) DDR4 3200 MHz CL16",
+      "mpn": "CMK16GX4M2B3200C16",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0143UM4TC"
+      }
+    },
+    {
+      "id": "ram-kingston-ddr4-32-3600",
+      "category": "ram",
+      "name": "Kingston FURY Beast 32 Go (2 x 16 Go) DDR4 3600 MHz CL18",
+      "mpn": "KF436C18BBK2/32",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B097K4QKQK"
+      }
+    },
+    {
+      "id": "gpu-arc-b580",
+      "category": "gpu",
+      "name": "Intel Arc B580 Limited Edition 12 Go",
+      "mpn": null,
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DPM9923G"
+      }
+    },
+    {
+      "id": "gpu-rx9060xt-16",
+      "category": "gpu",
+      "name": "Sapphire PULSE Radeon RX 9060 XT 16 Go",
+      "mpn": "11349-03-20G",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0F8C6MWSY"
+      }
+    },
+    {
+      "id": "gpu-rtx5060ti-16",
+      "category": "gpu",
+      "name": "ASUS DUAL GeForce RTX 5060 Ti OC 16 Go",
+      "mpn": "DUAL-RTX5060TI-O16G",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0F4DVKSZ4"
+      }
+    },
+    {
+      "id": "gpu-rtx5070-ventus",
+      "category": "gpu",
+      "name": "MSI GeForce RTX 5070 12G VENTUS 2X OC",
+      "mpn": "V531-022R",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DX7JJ87N"
+      }
+    },
+    {
+      "id": "gpu-rx9070xt-pulse",
+      "category": "gpu",
+      "name": "Sapphire PULSE Radeon RX 9070 XT 16 Go",
+      "mpn": "11348-03-20G",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DRPRZMK2"
+      }
+    },
+    {
+      "id": "gpu-rtx5070ti-windforce",
+      "category": "gpu",
+      "name": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G",
+      "mpn": "GV-N507TWF3OC-16GD",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DTR8FDMN"
+      }
+    },
+    {
+      "id": "gpu-rtx5080-tuf",
+      "category": "gpu",
+      "name": "ASUS TUF Gaming GeForce RTX 5080 OC 16 Go",
+      "mpn": "TUF-RTX5080-O16G-GAMING",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DS65KD1C"
+      }
+    },
+    {
+      "id": "gpu-rtx5090-suprim",
+      "category": "gpu",
+      "name": "MSI GeForce RTX 5090 32G SUPRIM LIQUID SOC",
+      "mpn": "V531-001R",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0BSN426TP"
+      }
+    },
+    {
+      "id": "gpu-rtx5090-astral",
+      "category": "gpu",
+      "name": "ASUS ROG Astral GeForce RTX 5090 OC 32 Go",
+      "mpn": "ROG-ASTRAL-RTX5090-O32G-GAMING",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DTHV8THW"
+      }
+    },
+    {
+      "id": "ssd-990pro-2to",
+      "category": "storage",
+      "name": "Samsung SSD 990 PRO M.2 NVMe PCIe 4.0 2 To",
+      "mpn": "MZ-V9P2T0BW",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0B9C4DKKG"
+      }
+    },
+    {
+      "id": "ssd-sn850x-1to",
+      "category": "storage",
+      "name": "WD_BLACK SN850X M.2 NVMe PCIe 4.0 1 To",
+      "mpn": "WDS100T2X0E",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0B7CKVCCV"
+      }
+    },
+    {
+      "id": "ssd-p3plus-2to",
+      "category": "storage",
+      "name": "Crucial P3 Plus M.2 NVMe PCIe 4.0 2 To",
+      "mpn": "CT2000P3PSSD8",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0BYW8FLKN"
+      }
+    },
+    {
+      "id": "ssd-nv3-1to",
+      "category": "storage",
+      "name": "Kingston NV3 M.2 NVMe PCIe 4.0 1 To",
+      "mpn": "SNV3S/1000G",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DBR3DZWG"
+      }
+    },
+    {
+      "id": "ssd-870evo-1to",
+      "category": "storage",
+      "name": "Samsung SSD 870 EVO 2,5\" SATA 1 To",
+      "mpn": "MZ-77E1T0B/EU",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B08PC5DKZQ"
+      }
+    },
+    {
+      "id": "hdd-barracuda-4to",
+      "category": "storage",
+      "name": "Seagate BarraCuda 3,5\" 4 To 5400 tr/min",
+      "mpn": "ST4000DM004",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0713R3Y6F"
+      }
+    },
+    {
+      "id": "psu-msi-a650bn",
+      "category": "psu",
+      "name": "MSI MAG A650BN 650 W 80 PLUS Bronze",
+      "mpn": "306-7ZP2B22-CE0",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "psu-corsair-rm750e",
+      "category": "psu",
+      "name": "Corsair RM750e ATX 3.1 750 W 80 PLUS Gold",
+      "mpn": "CP-9020295-EU",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0DMTMK2Q5"
+      }
+    },
+    {
+      "id": "psu-bequiet-pp12m-850",
+      "category": "psu",
+      "name": "be quiet! Pure Power 12 M 850 W 80 PLUS Gold",
+      "mpn": "BN344",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "psu-seasonic-gx1000",
+      "category": "psu",
+      "name": "Seasonic FOCUS GX-1000 ATX 3 1000 W 80 PLUS Gold",
+      "mpn": "FOCUS-GX-1000-ATX3",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "psu-corsair-sf750",
+      "category": "psu",
+      "name": "Corsair SF750 SFX 750 W 80 PLUS Platinum",
+      "mpn": "CP-9020284-EU",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "case-fractal-north",
+      "category": "case",
+      "name": "Fractal Design North Charcoal Black",
+      "mpn": "FD-C-NOR1C-01",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B09V878FXQ"
+      }
+    },
+    {
+      "id": "case-nzxt-h5-flow",
+      "category": "case",
+      "name": "NZXT H5 Flow (2024) Noir",
+      "mpn": "CC-H52FB-01",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "case-lianli-o11-evo",
+      "category": "case",
+      "name": "Lian Li O11 Dynamic EVO Noir",
+      "mpn": "O11DEX",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "case-corsair-3000d",
+      "category": "case",
+      "name": "Corsair 3000D AIRFLOW Noir",
+      "mpn": "CC-9011251-WW",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "case-cm-nr200p",
+      "category": "case",
+      "name": "Cooler Master NR200P V2 Mini-ITX",
+      "mpn": "MCB-NR200P-KCNN-S00",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "case-bequiet-psb500",
+      "category": "case",
+      "name": "be quiet! Pure Base 500DX Noir",
+      "mpn": "BGW37",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "cool-thermalright-pa120se",
+      "category": "cooler",
+      "name": "Thermalright Peerless Assassin 120 SE",
+      "mpn": null,
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0D8S2374W"
+      }
+    },
+    {
+      "id": "cool-noctua-nhd15g2",
+      "category": "cooler",
+      "name": "Noctua NH-D15 G2",
+      "mpn": "NH-D15 G2",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "cool-bequiet-drp5",
+      "category": "cooler",
+      "name": "be quiet! Dark Rock Pro 5",
+      "mpn": "BK036",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "cool-noctua-l9a-am5",
+      "category": "cooler",
+      "name": "Noctua NH-L9a-AM5 (low profile)",
+      "mpn": "NH-L9a-AM5",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "cool-arctic-lf3-360",
+      "category": "cooler",
+      "name": "ARCTIC Liquid Freezer III Pro 360 (AIO)",
+      "mpn": "ACFRE00180A",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "cool-corsair-h150i",
+      "category": "cooler",
+      "name": "Corsair iCUE LINK TITAN 360 RX RGB (AIO)",
+      "mpn": "CW-9061018-WW",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "os-win11-home",
+      "category": "os",
+      "name": "Microsoft Windows 11 Famille 64 bits (clé USB)",
+      "mpn": "HAJ-00113",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "os-win11-pro",
+      "category": "os",
+      "name": "Microsoft Windows 11 Professionnel 64 bits (clé USB)",
+      "mpn": "HAV-00164",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "per-logi-g502x",
+      "category": "peripheral",
+      "name": "Logitech G502 X LIGHTSPEED (souris sans fil)",
+      "mpn": "910-006180",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B07W6HRN5N"
+      }
+    },
+    {
+      "id": "per-logi-mxkeys-s",
+      "category": "peripheral",
+      "name": "Logitech MX Keys S (clavier AZERTY)",
+      "mpn": "920-011571",
+      "ean": null,
+      "knownLinks": {}
+    },
+    {
+      "id": "per-aoc-24g4x",
+      "category": "peripheral",
+      "name": "AOC Gaming 24G4X 23,8\" IPS 180 Hz",
+      "mpn": "24G4X",
+      "ean": null,
+      "knownLinks": {
+        "amazon": "https://www.amazon.fr/dp/B0CRBK6NHV"
+      }
+    }
+  ]
+}
