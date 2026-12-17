@@ -42,7 +42,18 @@ Serveur MCP qui permet à Claude (Claude Cowork / Claude Desktop) de travailler 
 4. Autoriser l'application sur votre compte Amazon Business avec un **compte administrateur** et récupérer le **refresh token** (ou un code d'autorisation, que `setup` sait échanger).
 5. En attendant la validation, une application de type **Sandbox** permet de tester avec des données fictives (`--sandbox`).
 
-## Installation sur votre ordinateur
+## Installation rapide (recommandée)
+
+1. Installez [Node.js](https://nodejs.org) LTS (20 ou plus récent) si ce n'est pas déjà fait.
+2. Téléchargez ce dossier (sur GitHub : bouton **Code → Download ZIP**, puis décompressez).
+3. Lancez l'installateur dans le dossier `amazon-business-mcp` :
+   - **Mac** : double-cliquez sur `installer-mac.command` (si macOS bloque : clic droit → Ouvrir) ;
+   - **Windows** : double-cliquez sur `installer-windows.bat`.
+4. Il installe tout, ajoute le connecteur à Claude Desktop / Cowork (avec une sauvegarde de votre configuration), puis enregistre vos identifiants Amazon si vous les avez déjà.
+
+Pour la demande d'accès chez Amazon, les réponses prêtes à copier sont dans [DEMANDE-ACCES-AMAZON.md](DEMANDE-ACCES-AMAZON.md).
+
+## Installation manuelle
 
 Prérequis : [Node.js](https://nodejs.org) 20 ou plus récent.
 
